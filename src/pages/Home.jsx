@@ -285,9 +285,6 @@ export default function Home() {
               <a href="mailto:giuliaraffaelli179@gmail.com" className="font-mono text-sm text-ink-dim hover:text-teal transition-colors neon-focus flex items-center gap-2">
                 <span className="text-teal">@</span> giuliaraffaelli179@gmail.com
               </a>
-              <a href="tel:+393341094073" className="font-mono text-sm text-ink-dim hover:text-teal transition-colors neon-focus flex items-center gap-2">
-                <span className="text-teal">#</span> +39 334 109 4073
-              </a>
               <a href="https://linkedin.com/in/giulia-raffaelli-" target="_blank" rel="noopener noreferrer" className="font-mono text-sm text-ink-dim hover:text-teal transition-colors neon-focus flex items-center gap-2">
                 <span className="text-teal">&gt;</span> linkedin.com/in/giulia-raffaelli-
               </a>
@@ -655,13 +652,6 @@ export default function Home() {
             </div>
 
             <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 sm:gap-8">
-              <a
-                href="tel:+393341094073"
-                className="font-mono text-lg text-teal hover:text-amber transition-colors neon-focus"
-              >
-                +39 334 109 4073
-              </a>
-              <span className="hidden sm:inline text-ink/30 font-mono">·</span>
               <a
                 href="https://linkedin.com/in/giulia-raffaelli-"
                 target="_blank"
