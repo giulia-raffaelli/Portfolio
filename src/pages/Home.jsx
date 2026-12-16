@@ -439,14 +439,14 @@ export default function Home() {
 
             {/* Node 1 — MSc Marketing */}
             <CoinCard delay={0} className="bg-panel border-l-4 border-amber p-6 group sparkle-card">
-              <div className="absolute top-0 right-0 p-2 bg-amber/10 text-amber font-mono text-xs font-bold">GPA 1.0/4</div>
+              <div className="absolute top-0 right-0 p-2 bg-amber/10 text-amber font-mono text-xs font-bold">GPA 1.0 · scale 1–5</div>
               <h3 className="font-pixel text-sm text-ink mb-2 leading-relaxed pr-20">MSc in Marketing</h3>
               <div className="font-mono text-xs text-amber mb-4">Wirtschaftsuniversität Wien (WU) · Sep 2025–Jun 2027</div>
               <div className="font-mono text-sm text-ink-dim">
                 <span className="text-ink font-bold">Coursework:</span> Global Marketing Strategy, Management by Experiments, Marketing Analytics, SQL & Power BI
               </div>
               <p className="font-mono text-sm text-ink-dim leading-relaxed mt-3">
-                <span className="text-ink font-bold">Thesis:</span> 'Generative AI Compress the Online Purchase Journey'
+                <span className="text-ink font-bold">Thesis:</span> 'The Pre-Decided Consumer: Does Generative AI Compress the Online Purchase Journey?'
               </p>
             </CoinCard>
 
@@ -481,7 +481,7 @@ export default function Home() {
 
             {/* Node 4 — WU Exchange */}
             <CoinCard delay={0.45} className="bg-panel border-l-4 border-amber/50 p-6 group sparkle-card">
-              <div className="absolute top-0 right-0 p-2 bg-amber/5 text-amber/70 font-mono text-xs font-bold">GPA 1.2/4</div>
+              <div className="absolute top-0 right-0 p-2 bg-amber/5 text-amber/70 font-mono text-xs font-bold">GPA 1.2 · scale 1–5</div>
               <div className="flex items-center gap-2 mb-2 flex-wrap">
                 <h3 className="font-pixel text-sm text-ink leading-relaxed">Exchange Program</h3>
                 <span className="font-mono text-[9px] text-amber/60 border border-amber/25 px-1.5 py-0.5 tracking-wider whitespace-nowrap">↳ Bocconi BSc · Year 3</span>
