@@ -258,7 +258,7 @@ export default function Home() {
             <motion.div variants={fadeIn} className="bg-magenta/10 border-l-4 border-magenta p-4 flex items-start gap-4">
               <span className="font-pixel text-magenta text-sm mt-1 animate-pulse">!</span>
               <p className="font-mono text-ink text-sm">
-                <strong className="text-magenta">Next -</strong> exchange semester in Kobe, Japan, from September to January.
+                <strong className="text-magenta">Now -</strong> exchange semester at Kobe University, Japan (Sep 2026 – Feb 2027), studying Business Administration.
               </p>
             </motion.div>
 
@@ -423,9 +423,12 @@ export default function Home() {
         <div className="relative">
           {/* Connector lines (Desktop only) */}
           <div className="hidden lg:block absolute inset-0 pointer-events-none z-0">
-            <svg className="w-full h-full" viewBox="0 0 800 600" preserveAspectRatio="none" style={{ minHeight: '500px' }}>
+            <svg className="w-full h-full" viewBox="0 0 800 900" preserveAspectRatio="none" style={{ minHeight: '500px' }}>
               {/* MSc → Bocconi BSc */}
               <path d="M 200 150 L 600 150" fill="none" stroke="rgba(255,182,39,0.3)" strokeWidth="4" strokeDasharray="8 8" />
+              {/* MSc → Kobe Exchange (same degree, linked) */}
+              <path d="M 200 150 L 200 450" fill="none" stroke="rgba(255,182,39,0.55)" strokeWidth="3" strokeDasharray="6 5" />
+              <text x="212" y="310" fill="rgba(255,182,39,0.4)" fontSize="10" fontFamily="monospace">↳ MSc sem 3</text>
               {/* Bocconi BSc → Exchange Program (same institution, linked) */}
               <path d="M 600 150 L 600 450" fill="none" stroke="rgba(255,182,39,0.55)" strokeWidth="3" strokeDasharray="6 5" />
               <text x="612" y="310" fill="rgba(255,182,39,0.4)" fontSize="10" fontFamily="monospace">↳ BSc yr 3</text>
@@ -442,6 +445,9 @@ export default function Home() {
               <div className="font-mono text-sm text-ink-dim">
                 <span className="text-ink font-bold">Coursework:</span> Global Marketing Strategy, Management by Experiments, Marketing Analytics, SQL & Power BI
               </div>
+              <p className="font-mono text-sm text-ink-dim leading-relaxed mt-3">
+                <span className="text-ink font-bold">Thesis:</span> 'Generative AI Compress the Online Purchase Journey'
+              </p>
             </CoinCard>
 
             {/* Node 2 — Bocconi */}
@@ -460,17 +466,20 @@ export default function Home() {
               </p>
             </CoinCard>
 
-            {/* Node 3 — Digital Marketing */}
-            <CoinCard delay={0.3} className="bg-panel border-l-4 border-amber/50 p-6 group sparkle-card">
-              <div className="absolute top-0 right-0 p-2 bg-amber/5 text-amber/70 font-mono text-xs">Online</div>
-              <h3 className="font-pixel text-sm text-ink mb-2 leading-relaxed">Master in Digital Marketing</h3>
-              <div className="font-mono text-xs text-amber/70 mb-4">Start2Impact University · Apr 2024–May 2025</div>
+            {/* Node 3 — Kobe Exchange */}
+            <CoinCard delay={0.3} className="bg-panel border-l-4 border-amber p-6 group sparkle-card">
+              <div className="absolute top-0 right-0 p-2 bg-magenta/10 text-magenta font-mono text-xs font-bold">NOW</div>
+              <div className="flex items-center gap-2 mb-2 flex-wrap pr-14">
+                <h3 className="font-pixel text-sm text-ink leading-relaxed">Exchange · Business Administration</h3>
+                <span className="font-mono text-[9px] text-amber/60 border border-amber/25 px-1.5 py-0.5 tracking-wider whitespace-nowrap">↳ WU MSc · Semester 3</span>
+              </div>
+              <div className="font-mono text-xs text-amber mb-4">Kobe University, Japan · Sep 2026–Feb 2027</div>
               <div className="font-mono text-sm text-ink-dim">
-                <span className="text-ink font-bold">Coursework:</span> SEO, Google Ads & Analytics, Meta Ads, Funnel Marketing, Copywriting, Video Editing
+                <span className="text-ink font-bold">Focus:</span> Financial Management, Business Analytics, Digital Platform Strategy
               </div>
             </CoinCard>
 
-            {/* Node 4 — Exchange */}
+            {/* Node 4 — WU Exchange */}
             <CoinCard delay={0.45} className="bg-panel border-l-4 border-amber/50 p-6 group sparkle-card">
               <div className="absolute top-0 right-0 p-2 bg-amber/5 text-amber/70 font-mono text-xs font-bold">GPA 1.2/4</div>
               <div className="flex items-center gap-2 mb-2 flex-wrap">
@@ -480,6 +489,16 @@ export default function Home() {
               <div className="font-mono text-xs text-amber/70 mb-4">Wirtschaftsuniversität Wien (WU) · Sep 2023–Jan 2024</div>
               <div className="font-mono text-sm text-ink-dim">
                 <span className="text-ink font-bold">Coursework:</span> Marketing, Corporate Finance, Strategic Management & Leadership
+              </div>
+            </CoinCard>
+
+            {/* Node 5 — Digital Marketing */}
+            <CoinCard delay={0.6} className="bg-panel border-l-4 border-amber/50 p-6 group sparkle-card">
+              <div className="absolute top-0 right-0 p-2 bg-amber/5 text-amber/70 font-mono text-xs">Online</div>
+              <h3 className="font-pixel text-sm text-ink mb-2 leading-relaxed">Master in Digital Marketing</h3>
+              <div className="font-mono text-xs text-amber/70 mb-4">Start2Impact University · Apr 2024–May 2025</div>
+              <div className="font-mono text-sm text-ink-dim">
+                <span className="text-ink font-bold">Coursework:</span> SEO, Google Ads & Analytics, Meta Ads, Funnel Marketing, Copywriting, Video Editing
               </div>
             </CoinCard>
 
